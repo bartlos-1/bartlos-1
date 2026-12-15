@@ -1,6 +1,6 @@
 ### Yurii Bezborodov
 
-Data Science graduate (BSc, University of Calgary, 2026) based in Calgary, looking for entry-level data science and machine learning roles.
+Data Science graduate (BSc, University of Calgary, 2026) based in Calgary, looking for entry-level data science, data engineering and machine learning roles.
 
 **Main project:** [Forest loss risk prediction](https://github.com/bartlos-1/deforestation-prediction). It forecasts tree-cover loss in the southern Rockies with Earth Engine features and XGBoost, validated on unseen regions and later years, and has a [live dashboard](https://bartlos-1.github.io/deforestation-prediction/). [What I fixed from v1](https://github.com/bartlos-1/deforestation-prediction/blob/main/docs/PIPELINE_REVIEW.md) explains why I rebuilt it.
 
