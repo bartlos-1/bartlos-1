@@ -2,9 +2,10 @@
 
 Data Science graduate (BSc, University of Calgary, 2026) based in Calgary, looking for entry-level data science, data engineering and machine learning roles.
 
-**Main project:** [Forest loss risk prediction](https://github.com/bartlos-1/deforestation-prediction). It forecasts tree-cover loss in the southern Rockies with Earth Engine features and XGBoost, validated on unseen regions and later years, and has a [live dashboard](https://bartlos-1.github.io/deforestation-prediction/). [What I fixed from v1](https://github.com/bartlos-1/deforestation-prediction/blob/main/docs/PIPELINE_REVIEW.md) explains why I rebuilt it.
+My two main projects, one model and one pipeline:
 
-**Data engineering:** [Alberta power lakehouse](https://github.com/bartlos-1/alberta-power-lakehouse). A Databricks pipeline that collects Alberta electricity market data from the AESO API, cleans and models it in SQL as a star schema with plant history (SCD Type 2), and is deployed as code through GitHub Actions. It has a [live dashboard](https://bartlos-1.github.io/alberta-power-lakehouse/) updated daily.
+- **[Forest loss risk prediction](https://github.com/bartlos-1/deforestation-prediction)** forecasts tree-cover loss in the southern Rockies from Earth Engine data with XGBoost. My first version looked great and turned out to be leaking, so I rebuilt the testing around regions and years the model never saw. [What I fixed from v1](https://github.com/bartlos-1/deforestation-prediction/blob/main/docs/PIPELINE_REVIEW.md) · [live dashboard](https://bartlos-1.github.io/deforestation-prediction/)
+- **[Alberta power lakehouse](https://github.com/bartlos-1/alberta-power-lakehouse)** is a Databricks pipeline for Alberta's electricity market. It pulls data from the AESO API, models it in SQL as a star schema with plant history (SCD Type 2), runs 48 tests and deploys through GitHub Actions. The recalculated pool price matches AESO's to within $0.002/MWh. [Live dashboard](https://bartlos-1.github.io/alberta-power-lakehouse/), updated daily
 
 **Other work:** [startup exit analysis](https://github.com/bartlos-1/startup-analysis) · [lip reading with deep learning](https://github.com/bartlos-1/Lingolens_deployed) · [Salus](https://github.com/bartlos-1/salus) (Hack the Change 2025) · [TaxRAG](https://github.com/bartlos-1/canadian-tax-rag) (in progress)
 
